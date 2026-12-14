@@ -1,0 +1,38 @@
+{
+  "latin": {
+    "kef": "El Ksour|Kef Est|Kalaat Sinane|Sers|Sakiet Sidi Youssef|Tajerouine|Kalaa Khasba|Dahmani|Jerissa|Kef Ouest|Nebeur",
+    "sidi-bouzid": "Mezzouna|Ouled Haffouz|Jilma|Meknassy|Cebbala Ouled Asker|Sidi Bouzid Ouest|Souk Jedid|Sidi Bouzid Est|Bir El Hafey|Menzel Bouzaiane|Regueb|Sidi Ali Ben Aoun",
+    "siliana": "El Aroussa|Makthar|Bou Rouis|Bou Arada|Gaafour|Siliana Sud|Bargou|El Krib|Rouhia|Siliana Nord|Kesra",
+    "bizerte": "Mateur|Ghezala|Utique|Bizerte Sud|Bizerte Nord|Menzel Bourguiba|Menzel Jemil|Ras Jebel|Jarzouna|Tinja|Ghar El Melh|El Alia|Joumine|Sejnane",
+    "mahdia": "El Jem|Essouassi|Chorbane|Ksour Essef|Mahdia Ville|Hebira|Chebba|Bou Merdes|Melloulech|Ouled Chamekh|Sidi Alouane",
+    "gafsa": "El Ksar|Sidi Aich|Redeyef|Sened|Mdhilla|El Guettar|Gafsa Nord|Metlaoui|Belkhir|Moularès|Gafsa Sud",
+    "sfax": "Sfax Sud|Jebiniana|Sfax Ville|Agareb|Thyna|Sfax Ouest|Skhira|Sakiet Ezzit|Sakiet Eddaier|Bir Ali Ben Khalifa|Ghraiba|Mahres|El Amra",
+    "kairouan": "Chebika|Kairouan Sud|Haffouz|Oueslatia|El Ala|Sbikha|Cherarda|Hajeb El Ayoun|Bou Hajla|Kairouan Nord|Nasrallah",
+    "tataouine": "Tataouine Nord|Remada|Smar|Ghomrassen|Tataouine Sud|Bir Lahmar|Dhehiba",
+    "nabeul": "Soliman|El Mida|Korba|Nabeul Ville|Grombalia|Hammamet|Dar Chaabane El Fehri|Bou Argoub|Beni Khalled|Beni Khiar|El Haouaria|Hammam Ghezèze|Takelsa|Menzel Bouzelfa|Kelibia|Menzel Temime",
+    "zaghouan": "Nadhour|Zriba|Zaghouan Ville|El Fahs|Bir Mcherga|Saouaf",
+    "monastir": "Zeramdine|Beni Hassen|Ksar Hellal|Teboulba|Sayada-Lamta-Bou Hajar|Ksibet El Mediouni|Ouerdanine|Sahline|Bekalta|Bembla|Jemmal|Moknine|Monastir Ville",
+    "gabes": "Gabès Ouest|Mareth|Nouvelle Matmata|Métouia|Gabès Médina|Ghannouch|Gabès Sud|Menzel Habib|El Hamma|Matmata",
+    "medenine": "Sidi Makhlouf|Médenine Sud|Médenine Nord|Zarzis|Ben Gardane|Djerba Ajim|Djerba Houmt Souk|Djerba Midoun|Beni Khedache",
+    "kasserine": "Thala|Haidra|Kasserine Nord|Sbiba|Kasserine Sud|Foussana|Ezzouhour|Majel Bel Abbes|El Ayoun|Jedelienne|Sbeitla|Feriana|Hassi El Ferid",
+    "jendouba": "Aïn Draham|Ghardimaou|Fernana|Tabarka|Oued Meliz",
+    "tunis": "Ettahrir|Ezzouhour|Médina|Bab Souika|La Marsa|Le Bardo|Sidi El Béchir|Omrane Supérieur|Kabaria|La Goulette|Jebel Jelloud|Ouardia|El Menzah|Le Kram|Hraïria|Bab Bhar|Omrane|Cité El Khadra|Sidi Hassine|Séjoumi",
+    "sousse": "Enfidha|M'saken|Kondar|Sousse Jawhara|Sidi Bou Ali|Sidi El Hani|Zaouia-Ksiba-Thrayet|Sousse Riadh|Sousse Sidi Abdelhamid|Sousse Médina|Hammam Sousse|Bouficha|Kalaa Kebira|Kalaa Seghira|Akouda|Hergla",
+    "ben-arous": "Fouchana|Mornag|Ben Arous Ville|Nouvelle Médina|El Mourouj|Hammam Chott|Ezzahra|Mégrine|Boumhel El Bassatine|Hammam Lif|Mohamedia|Radès",
+    "beja": "Medjez El Bab|Béja Sud|Amdoun|Goubellat|Béja Nord|Thibar|Testour|Téboursouk|Nefza",
+    "kebili": "Kébili Nord|Kébili Sud|Souk Lahad|Douz Nord|Douz Sud|Faouar",
+    "tozeur": "Degache|Nefta|Hazoua|Tozeur Ville|Tamerza",
+    "manouba": "Tebourba|Manouba Ville|El Battan|Douar Hicher|Borj El Amri|Oued Ellil|Mornaguia|Jedaida",
+    "ariana": "Mnihla|Kalaat El Andalous|La Soukra|Raoued|Ettadhamen|Ariana Ville|Sidi Thabet"
+  },
+  "arabic": {
+    "Jendouba Nord": "جندوبة الشمالية",
+    "Menzel Chaker": "منزل شاكر",
+    "El Hencha": "الحنشة",
+    "Carthage": "قرطاج",
+    "Bou Salem": "بوسالم",
+    "Balta Bouawene": "بلطة بوعوان",
+    "Jendouba Sud": "جندوبة",
+    "Kerkennah": "قرقنة"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "vortex-backend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc && vite build",
+    "typecheck": "tsc",
+    "start": "node dist/main.js"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "typescript": "~5.9",
+    "vite": "^7.3.8"
+  }
+}

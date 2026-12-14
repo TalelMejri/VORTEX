@@ -1,0 +1,140 @@
+/* VORTEX design tokens. Orange charte: black, white, #FF7900, crisp corners, hairlines. */
+:root {
+  --bg: #f4f6f9;
+  --surface: #ffffff;
+  --surface-2: #f8f9fb;
+  --surface-3: #eef1f5;
+  --ink: #172033;
+  --ink-2: #55617a;
+  --ink-3: #5d6980;
+  --line: #e2e7ee;
+  --line-strong: #c6ceda;
+  --brand: #ff7900;
+  --brand-light: #ffb066;
+  --brand-ink: #a34d00;
+  /* Public pages and their 3D model, drawn as a survey sheet: paper here, night in .dark. */
+  --landing-bg: #f7f5f0;
+  --landing-footer: #ffffff;
+  --field-line: #7d879b;
+  --model-cap: #c9d8f2;
+  --model-side: #92a9d6;
+  --model-edge: #2f4a80;
+  --model-border: #47629a;
+  --model-hot-cap: #ff7900;
+  --model-hot-side: #b85a00;
+  --model-hot-edge: #a34d00;
+  --model-pole: #46598a;
+  --model-head: #b85a00;
+  --model-grid: #b4bfd4;
+  --model-grid-ink: #5d6980;
+  --model-paper: #10172a;
+  --model-paper-ink: #ffffff;
+  --model-paper-ink-2: #c4cde0;
+  --heat-1: #eaf2fd;
+  --heat-2: #bcd6f7;
+  --heat-3: #80b0ee;
+  --heat-4: #4a8ddf;
+  --heat-5: #1e5fb0;
+  --brand-soft: #fff0e2;
+  --success: #16a34a;
+  --warning: #f59e0b;
+  --critical: #ef4444;
+  --success-ink: #0f7a37;
+  --critical-ink: #c01f1f;
+
+  --rail: #ffffff;
+  --rail-2: #eef1f5;
+  --rail-ink: #172033;
+  --rail-ink-2: #55617a;
+  --rail-line: #e2e7ee;
+
+  /* Official QoE grid (CX PULSE): excellent / good / degraded / strongly degraded / critical */
+  --band-excellent: #15803d;
+  --band-good: #5aad4a;
+  --band-degraded: #dc9e00;
+  --band-severe: #e4690b;
+  --band-critical: #c9161d;
+  --band-na: #9aa4b2;
+
+  /* Categorical chart slots, validated for colour-vision deficiency on the light surface */
+  --chart-1: #e8710a;
+  --chart-2: #2a78d6;
+  --chart-3: #1baf7a;
+  --chart-4: #7b4fd6;
+  --chart-5: #d6457a;
+  --chart-grid: #e9edf3;
+  --chart-axis: #c6ceda;
+
+  --map-sea: #dfe6ee;
+  --map-land: #ffffff;
+  --map-border: #b7c1d0;
+
+  --shadow-pop: 0 16px 40px -12px rgb(16 24 39 / 0.22);
+}
+
+.dark {
+  --heat-1: #1b2b45;
+  --heat-2: #224a80;
+  --heat-3: #2a6cbe;
+  --heat-4: #3987e5;
+  --heat-5: #7fb4f5;
+  --bg: #101827;
+  --surface: #172337;
+  --surface-2: #1b293f;
+  --surface-3: #21314a;
+  --ink: #edf1f8;
+  --ink-2: #a7b3c7;
+  --ink-3: #97a5bd;
+  --line: #26364f;
+  --line-strong: #35486a;
+  --brand: #ff7900;
+  --brand-ink: #ff9d45;
+  --brand-soft: #3a2a1c;
+  --success-ink: #4ade80;
+  --critical-ink: #ff8a80;
+
+  --rail: #0b101b;
+  --rail-2: #151d2e;
+  --rail-ink: #e8edf5;
+  --rail-ink-2: #93a0b6;
+  --rail-line: #1f2a3e;
+
+  --landing-bg: #0a101d;
+  --landing-footer: #080d18;
+  --field-line: #66708a;
+  --model-cap: #22335a;
+  --model-side: #16223e;
+  --model-edge: #93a9da;
+  --model-border: #8298c9;
+  --model-hot-cap: #ff7900;
+  --model-hot-side: #a24e00;
+  --model-hot-edge: #ffe0bd;
+  --model-pole: #5f749f;
+  --model-head: #ffb066;
+  --model-grid: #34486f;
+  --model-grid-ink: #7c8fb8;
+  --model-paper: #f5f0e6;
+  --model-paper-ink: #10172a;
+  --model-paper-ink-2: #4a556d;
+
+  --band-excellent: #2fbf6b;
+  --band-good: #8bcf5c;
+  --band-degraded: #f2b91f;
+  --band-severe: #f47f2a;
+  --band-critical: #f0525a;
+  --band-na: #65748f;
+
+  --chart-1: #e06c00;
+  --chart-2: #3987e5;
+  --chart-3: #199e70;
+  --chart-4: #9085e9;
+  --chart-5: #d55181;
+  --chart-grid: #243450;
+  --chart-axis: #35486a;
+
+  --map-sea: #0b1220;
+  --map-land: #16223a;
+  --map-border: #3a4d70;
+
+  --shadow-pop: 0 18px 48px -12px rgb(0 0 0 / 0.6);
+}

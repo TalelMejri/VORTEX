@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>VORTEX · Telecom Network Intelligence</title>
+    <meta name="description" content="See the signal. Predict the impact. Take action. Network quality, customer contacts and churn risk on one map." />
+    <meta name="theme-color" content="#0C111C" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <script>
+      // Applied before first paint so there is no flash of the wrong theme or direction.
+      ;(function () {
+        var theme = 'dark'
+        var lang = (navigator.language || 'en').slice(0, 2)
+        try {
+          var stored = JSON.parse(localStorage.getItem('vortex-prefs') || '{}').state || {}
+          if (stored.theme === 'light' || stored.theme === 'dark') theme = stored.theme
+          else if (stored.theme === 'system') theme = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
+          if (stored.language) lang = stored.language
+        } catch (e) {}
+        if (lang !== 'fr' && lang !== 'ar') lang = 'en'
+        var root = document.documentElement
+        root.classList.toggle('dark', theme === 'dark')
+        root.style.colorScheme = theme
+        document.querySelector('meta[name="theme-color"]').setAttribute('content', theme === 'dark' ? '#0C111C' : '#FFFFFF')
+        root.lang = lang
+        root.dir = lang === 'ar' ? 'rtl' : 'ltr'
+      })()
+    </script>
+    <style>
+      html { background: #f4f6f9; }
+      html.dark { background: #101827; }
+      #boot { position: fixed; inset: 0; display: grid; place-items: center; }
+      #boot svg { width: 56px; height: 56px; animation: boot-spin 1.4s linear infinite; }
+      @keyframes boot-spin { to { transform: rotate(360deg); } }
+      @media (prefers-reduced-motion: reduce) { #boot svg { animation: none; } }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div id="boot" role="status" aria-label="VORTEX">
+        <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="19" stroke="#FF7900" stroke-width="4" stroke-linecap="round" stroke-dasharray="78 42" /><circle cx="24" cy="24" r="4" fill="#FF7900" /></svg>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

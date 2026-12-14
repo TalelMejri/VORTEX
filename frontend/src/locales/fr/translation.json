@@ -1,0 +1,950 @@
+{
+  "common": {
+    "clear": "Effacer",
+    "close": "Fermer",
+    "cancel": "Annuler"
+  },
+  "nav": {
+    "label": "Navigation principale",
+    "home": "Retour à la vue d’ensemble",
+    "skip": "Aller au contenu",
+    "open": "Ouvrir la navigation",
+    "collapse": "Réduire",
+    "expand": "Développer",
+    "overview": "Vue d’ensemble",
+    "map": "Carte du réseau",
+    "churn": "Intelligence churn",
+    "typology": "Typologie des contacts",
+    "qoe": "QoE et segmentation",
+    "customers": "Client 360",
+    "actions": "Centre d’actions",
+    "insights": "Assistant IA",
+    "settings": "Paramètres",
+    "group": {
+      "monitor": "Superviser",
+      "intelligence": "Comprendre",
+      "act": "Agir"
+    }
+  },
+  "workspace": {
+    "label": "Espace de travail",
+    "national": "Vue nationale",
+    "care": "Service client",
+    "network": "Exploitation réseau",
+    "marketing": "Marketing",
+    "changed": "Espace de travail : {{name}}",
+    "effect": {
+      "national": "Le tableau de bord s’ouvre sur le parcours client.",
+      "care": "L’établi et les clients à contacter passent en premier.",
+      "network": "La météo du réseau et les sites à réparer passent en premier.",
+      "marketing": "La fidélité et les segments à cibler passent en premier."
+    }
+  },
+  "profile": {
+    "label": "Menu utilisateur",
+    "name": "Compte de l’équipe",
+    "role": "Connecté au serveur",
+    "signOut": "Se déconnecter"
+  },
+  "language": {
+    "label": "Langue"
+  },
+  "theme": {
+    "dark": "Sombre",
+    "light": "Clair",
+    "system": "Système",
+    "toDark": "Passer en mode sombre",
+    "toLight": "Passer en mode clair"
+  },
+  "search": {
+    "title": "Rechercher dans VORTEX",
+    "placeholder": "Lieux, sites, clients…",
+    "empty": "Aucun résultat",
+    "group": {
+      "pages": "Pages",
+      "places": "Lieux",
+      "sites": "Sites",
+      "customers": "Clients"
+    }
+  },
+  "states": {
+    "loading": "Chargement",
+    "emptyTitle": "Rien à afficher",
+    "emptyHint": "Aucun élément ne correspond à la sélection. Ajustez les filtres ou la période.",
+    "errorTitle": "Impossible d’afficher cette vue",
+    "retry": "Réessayer",
+    "loadErrorTitle": "Impossible de charger ces données",
+    "loadErrorHint": "Rien n’a été modifié. Réessayez."
+  },
+  "table": {
+    "pagination": "Pagination",
+    "summary": "Page {{page}} sur {{pages}} · {{total}} résultats",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "searchToken": "Rechercher un jeton client…",
+    "openCustomer": "Ouvrir le client {{token}}",
+    "customer": "Jeton client",
+    "contact": "Jeton contact",
+    "product": "Produit",
+    "offer": "Offre",
+    "tenure": "Ancienneté",
+    "churnProbability": "Risque de départ (rang)",
+    "risk": "Risque",
+    "qoe": "Score QoE",
+    "action": "Action proposée",
+    "date": "Date du contact",
+    "family": "Famille",
+    "context": "État du site d’attache",
+    "source": "Source"
+  },
+  "filter": {
+    "all": "{{label}} : tout",
+    "reset": "Réinitialiser les filtres",
+    "product": "Produit",
+    "offerType": "Type d’offre",
+    "segment": "Segment",
+    "usage": "Usage",
+    "technology": "Technologie",
+    "severity": "Gravité"
+  },
+  "geo": {
+    "country": "Tunisie",
+    "national": "National",
+    "governorate": "Gouvernorat",
+    "delegation": "Délégation",
+    "site": "Site"
+  },
+  "product": {
+    "mobile": "Mobile",
+    "maxbox": "Maxbox"
+  },
+  "offerType": {
+    "prepaid": "Prépayé",
+    "hybrid": "Hybride",
+    "postpaid": "Postpayé"
+  },
+  "segment": {
+    "consumer": "Grand public",
+    "pro": "Professionnel",
+    "enterprise": "Entreprise"
+  },
+  "usage": {
+    "voice": "Surtout voix",
+    "data": "Surtout data",
+    "streaming": "Surtout streaming",
+    "mixed": "Usage mixte"
+  },
+  "value": {
+    "high": "élevée",
+    "medium": "moyenne",
+    "low": "standard"
+  },
+  "risk": {
+    "high": "Élevé",
+    "medium": "Moyen",
+    "low": "Faible"
+  },
+  "inspectorRisk": {
+    "high": "Clients à risque élevé",
+    "medium": "Clients à risque moyen",
+    "low": "Clients à risque faible"
+  },
+  "severity": {
+    "critical": "Critique",
+    "major": "Majeur",
+    "minor": "Mineur"
+  },
+  "incidentStatus": {
+    "open": "En cours",
+    "resolved": "Résolu"
+  },
+  "incidentCause": {
+    "power": "Coupure de courant",
+    "radio": "Matériel radio",
+    "transmission": "Transmission",
+    "software": "Logiciel",
+    "environment": "Environnement"
+  },
+  "status": {
+    "new": "Nouveau",
+    "progress": "En cours",
+    "resolved": "Résolu"
+  },
+  "band": {
+    "excellent": "Très bonne",
+    "good": "Satisfaisante",
+    "degraded": "Dégradée",
+    "severe": "Fortement dégradée",
+    "critical": "Critique",
+    "na": "Non évaluée"
+  },
+  "shareBand": {
+    "low": "Moins de 10 %",
+    "moderate": "10 – 20 %",
+    "high": "20 – 35 %",
+    "severe": "35 % et plus",
+    "na": "Non évalué"
+  },
+  "grade": {
+    "good": "Bon",
+    "degraded": "Dégradé",
+    "bad": "Mauvais"
+  },
+  "kpi": {
+    "availability": "Disponibilité cellule",
+    "setupSuccess": "Succès d’établissement",
+    "dropRate": "Taux de coupure data",
+    "prbLoad": "Charge radio (PRB)",
+    "dlThroughput": "Débit utilisateur DL",
+    "ulThroughput": "Débit utilisateur UL",
+    "cqi": "Qualité canal (CQI)",
+    "interference": "Interférence UL",
+    "dlDelay": "Délai radio DL"
+  },
+  "cause": {
+    "congestion": "Congestion de capacité probable",
+    "availability": "Défaut de disponibilité probable",
+    "coverage": "Couverture faible probable",
+    "interference": "Interférence radio probable",
+    "none": "Aucune cause réseau dominante"
+  },
+  "playbook": {
+    "indoorCheck": "Vérifier le terminal et la couverture intérieure",
+    "technicalCallback": "Rappel technique et diagnostic de ligne",
+    "retentionCall": "Appel de rétention prioritaire",
+    "caseOwner": "Désigner un référent jusqu’à résolution",
+    "onboardingCall": "Appel de suivi d’accueil",
+    "proactiveOffer": "Offre proactive personnalisée",
+    "addCapacity": "Ajouter de la capacité ou rééquilibrer le trafic",
+    "restorePower": "Intervention terrain : énergie et transmission",
+    "optimiseCoverage": "Optimiser le tilt et la couverture",
+    "huntInterference": "Localiser la source d’interférence",
+    "monitor": "Maintenir la surveillance",
+    "serviceGesture": "Geste commercial et information proactive",
+    "retentionCampaign": "Campagne de rétention ciblée"
+  },
+  "metric": {
+    "about": "À propos : {{label}}",
+    "trend": "Tendance récente : {{label}}",
+    "customers": {
+      "label": "Clients analysés",
+      "context": "Clients du modèle de départ dont le site est localisé",
+      "help": "Clients des fichiers de départ dont le site figure à l’inventaire. Les scores des clients d’entraînement sont hors pli."
+    },
+    "highRisk": {
+      "label": "Clients à risque de churn élevé",
+      "context": "Tendance : churn observé, sept. / août",
+      "help": "Les 5 % de scores les plus élevés."
+    },
+    "avgQoe": {
+      "label": "Score QoE moyen",
+      "context": "Dernier score des clients évalués",
+      "help": "Moyenne du score explicable de 0 à 100 sur les clients évalués."
+    },
+    "health": {
+      "label": "Santé du réseau",
+      "context": "Par rapport à il y a 30 jours",
+      "help": "Score de 0 à 100 issu des KPI radio, pondéré par les clients de chaque site."
+    },
+    "incidents": {
+      "label": "Incidents réseau en cours",
+      "context": "Tendance : nouveaux incidents par semaine",
+      "help": "Incidents encore ouverts dans le fichier réseau."
+    },
+    "sitesAtRisk": {
+      "label": "Sites à traiter",
+      "context": "Par rapport à il y a trois semaines",
+      "help": "Sites dont le score de santé est sous le seuil d’action de 65."
+    }
+  },
+  "metricName": {
+    "churnProbability": "Risque de départ (rang)",
+    "siteHealth": "Santé du site",
+    "expectedChurners": "Départs attendus",
+    "highRiskCustomers": "Clients à risque élevé",
+    "mediumRiskCustomers": "Clients à risque moyen",
+    "nationalMeanRisk": "Risque moyen national",
+    "topMeanRisk": "Risque moyen le plus élevé",
+    "topRisk": "Risque le plus élevé (rang)",
+    "sitesAtRisk": "Sites sous 65",
+    "openIncidents": "Incidents ouverts",
+    "networkHealth": "Santé du réseau",
+    "avgQoe": "QoE moyenne",
+    "customersUnder65": "Clients sous 65",
+    "evaluated": "Clients évalués",
+    "mobileRisk": "Risque moyen mobile",
+    "maxboxRisk": "Risque moyen Maxbox"
+  },
+  "chart": {
+    "timeRange": "Période",
+    "range": {
+      "d7": "7 j",
+      "d30": "30 j",
+      "d90": "90 j",
+      "m3": "3 m",
+      "m6": "6 m",
+      "all": "Tout"
+    },
+    "showTable": "Afficher en tableau",
+    "showChart": "Afficher en graphique",
+    "date": "Date",
+    "month": "Mois",
+    "severity": "Gravité",
+    "count": "Nombre",
+    "customers": "Clients",
+    "scoreRange": "Tranche de score"
+  },
+  "overview": {
+    "kpis": "Indicateurs clés",
+    "health": {
+      "title": "Santé du réseau et expérience",
+      "subtitle": "Santé quotidienne du réseau sur 100, à partir des indicateurs radio"
+    },
+    "severity": {
+      "title": "Incidents par gravité",
+      "subtitle": "Débutés sur la période choisie",
+      "center": "incidents"
+    },
+    "churn": {
+      "title": "Évolution du churn",
+      "subtitle": "Observé de janvier à septembre"
+    },
+    "distribution": {
+      "title": "Distribution de la QoE",
+      "subtitle": "Clients par tranche de 5 points"
+    },
+    "segments": {
+      "title": "Segmentation des clients",
+      "subtitle": "Classes d’expérience dans chaque segment"
+    },
+    "governorates": {
+      "title": "Gouvernorats les plus touchés",
+      "subtitle": "Part des clients sous 65. Chaque carré est placé à peu près là où se trouve le gouvernorat."
+    },
+    "record": "Les tendances",
+    "terrain": {
+      "title": "Où ça fait mal, en 3D",
+      "subtitle": "La hauteur compte, la couleur montre la concentration. Cliquez un gouvernorat ou faites glisser pour tourner.",
+      "measureLabel": "Mesure",
+      "measure": {
+        "experience": "Mauvaise expérience",
+        "churn": "Risque de départ",
+        "network": "Sites faibles"
+      },
+      "value": {
+        "experience": "Clients sous 65",
+        "churn": "Clients à risque élevé",
+        "network": "Sites sous 65"
+      },
+      "rate": {
+        "experience": "Couleur : part des clients sous 65",
+        "churn": "Couleur : part des clients à risque élevé",
+        "network": "Couleur : part des sites sous 65"
+      },
+      "height": "Hauteur : {{measure}}",
+      "canvas": "Carte 3D de la Tunisie par gouvernorat : {{measure}}",
+      "rank": "Numéro {{rank}} sur {{total}} · {{measure}}",
+      "ranking": "Gouvernorats, du pire au meilleur",
+      "all": "Afficher les {{count}}",
+      "fewer": "Afficher moins",
+      "reset": "Tourner ou réinitialiser la vue"
+    },
+    "next": {
+      "title": "À faire en premier",
+      "subtitle": "Le premier élément ouvert de chaque liste du Centre d’actions",
+      "start": "Démarrer",
+      "startFor": "Démarrer {{token}}",
+      "all": "Toutes les actions",
+      "done": "Tout est résolu sur ces listes."
+    }
+  },
+  "map": {
+    "incidentBadge": "Un losange numéroté sur un anneau compte les incidents du groupe.",
+    "incidentsCount": "{{count}} incidents",
+    "incidentsCount_one": "{{count}} incident",
+    "breadcrumb": "Emplacement",
+    "regionLabel": "Carte interactive de la Tunisie",
+    "searchPlaceholder": "Lieu, site ou client…",
+    "layersFilters": "Couches et filtres",
+    "layers": "Couches",
+    "filters": "Filtres",
+    "legend": "Légende",
+    "layer": {
+      "health": "Santé des sites",
+      "qoe": "Score QoE",
+      "churn": "Risque de churn",
+      "incidents": "Incidents réseau",
+      "degradation": "Dégradation radio"
+    },
+    "healthy": "Sain (80 et plus)",
+    "degraded": "Dégradé (65 – 79)",
+    "critical": "Critique (sous 50)",
+    "shareUnder65": "Clients sous 65",
+    "churnLegend": "Taille du cercle : part des clients à risque élevé",
+    "openIncidents": "Incidents en cours",
+    "low": "Faible",
+    "high": "Forte",
+    "highRiskShare": "Part à risque élevé",
+    "highRiskShort": "à risque élevé",
+    "compare": "Comparer",
+    "fullscreen": "Plein écran",
+    "exitFullscreen": "Quitter le plein écran",
+    "fullscreenError": "Le plein écran n’est pas disponible ici",
+    "inspector": "Fiche de la zone",
+    "boundariesError": "Impossible de charger les limites administratives.",
+    "severe": "Fortement dégradé (50 – 64)"
+  },
+  "compare": {
+    "title": "Comparer deux zones",
+    "metric": "Indicateur",
+    "first": "Première zone",
+    "second": "Seconde zone",
+    "note": "Le vert marque le meilleur des deux. Les chiffres suivent les filtres en cours."
+  },
+  "timeline": {
+    "title": "Chronologie des incidents",
+    "count": "{{count}} incidents · {{place}}",
+    "count_one": "{{count}} incident · {{place}}",
+    "incident": "Incident",
+    "now": "Maintenant",
+    "status": "Date, gravité, statut",
+    "more": "Afficher plus"
+  },
+  "inspector": {
+    "health": "Santé",
+    "under65": "sous 65",
+    "customers": "Clients",
+    "evaluated": "{{value}} évalués",
+    "impacted": "Clients impactés",
+    "belowThreshold": "QoE sous 65",
+    "avgQoe": "QoE moyenne",
+    "openIncidents": "Incidents en cours",
+    "sitesAtRisk": "{{count}} sites sous 65",
+    "sitesAtRisk_one": "{{count}} site sous 65",
+    "churnDistribution": "Répartition du risque de churn",
+    "qoeDistribution": "Classes d’expérience",
+    "radioKpis": "KPI radio",
+    "degradedKpis": "KPI dégradés",
+    "noDegradedKpi": "Tous les KPI radio respectent leurs seuils.",
+    "sitesCount": "{{count}} sites",
+    "sitesCount_one": "{{count}} site",
+    "technology": "Sites par technologie",
+    "cause": "Cause probable et action",
+    "recurrence": "Dégradé {{count}} semaines sur les 4 dernières",
+    "openActions": "Ouvrir le centre d’actions",
+    "worstSites": "Sites à corriger en premier",
+    "priority": "P {{value}}",
+    "priorityRule": "P = clients impactés × gravité × (1 + récurrence)",
+    "customersToWatch": "Clients à surveiller",
+    "events": "Événements réseau récents",
+    "noEvents": "Aucun événement enregistré.",
+    "source": "Au {{date}}. Source : données du hackathon."
+  },
+  "churn": {
+    "eyebrow": "T1 · Octobre 2026",
+    "title": "Intelligence churn",
+    "subtitle": "Qui risque de partir, où et avec quel profil. Les scores classent les clients ; ce ne sont pas des probabilités.",
+    "definition": {
+      "mobile": "Churn mobile : la ligne est inactive en octobre.",
+      "maxbox": "Churn Maxbox : la box est suspendue ou désactivée en octobre."
+    },
+    "total": "Clients au total",
+    "meanProbability": "Rang de risque moyen",
+    "octoberTarget": "Mois cible : octobre 2026",
+    "distribution": {
+      "title": "Distribution du score de churn",
+      "subtitle": "Clients par dixième du classement, par produit"
+    },
+    "scoreBand": "Rang de risque",
+    "product": {
+      "title": "Mobile et Maxbox",
+      "subtitle": "Part de risque élevé et moyen"
+    },
+    "trend": {
+      "title": "Churn au fil des mois",
+      "subtitle": "Taux observé, de janvier à septembre"
+    },
+    "tenure": {
+      "title": "Risque selon l’ancienneté",
+      "subtitle": "Rang de risque moyen, ancienneté en mois"
+    },
+    "tenureBucket": "{{range}}",
+    "offer": {
+      "title": "Risque par offre",
+      "subtitle": "Rang de risque moyen"
+    },
+    "governorate": {
+      "title": "Risque par gouvernorat",
+      "subtitle": "Les dix rangs de risque moyens les plus élevés"
+    },
+    "table": {
+      "title": "Liste des clients à risque",
+      "subtitle": "Sélectionnez une ligne pour la synthèse client."
+    }
+  },
+  "typology": {
+    "eyebrow": "T2 · Typologie des contacts",
+    "title": "Typologie des contacts",
+    "subtitle": "Pourquoi les clients contactent le service client : technique, commercial ou résiliation.",
+    "contacts": "Contacts",
+    "period": "Contacts enregistrés et prédits",
+    "contactCount": "{{formatted}} contacts",
+    "codeLabel": "Code typologie",
+    "distribution": {
+      "title": "Typologies les plus fréquentes",
+      "subtitle": "Huit premiers codes, colorés par famille"
+    },
+    "families": {
+      "title": "Technique, commerciale, résiliation",
+      "subtitle": "Part de tous les contacts"
+    },
+    "trend": {
+      "title": "Évolution des contacts",
+      "subtitle": "Volume mensuel, cinq derniers mois complets"
+    },
+    "product": {
+      "title": "Typologie par produit",
+      "subtitle": "Contacts par famille"
+    },
+    "heatmap": {
+      "title": "Typologie par gouvernorat",
+      "subtitle": "Les douze gouvernorats avec le plus de contacts"
+    },
+    "explorer": {
+      "title": "Explorateur de typologies",
+      "search": "Chercher un contact, client ou code…"
+    },
+    "openContact": "Ouvrir le contact {{id}}",
+    "contactDetail": "Détail du contact",
+    "code": {
+      "RET632": "Échec de connexion",
+      "RET634": "Lenteur",
+      "RETD01": "Déconnexions fréquentes",
+      "RETD02": "Absence de couverture",
+      "RETD03": "Qualité d’appel dégradée",
+      "REC541": "Perte de solde",
+      "RECD01": "Contestation de facture",
+      "RECD02": "Option non activée",
+      "RECD03": "Problème de recharge",
+      "RES761": "Autre motif",
+      "RESD01": "Qualité de service",
+      "RESD02": "Prix ou concurrence"
+    },
+    "recorded": "Enregistré",
+    "predicted": "Prédit par T2",
+    "note": "Codes et libellés viennent du challenge. Les codes prédits sont ceux du modèle T2."
+  },
+  "family": {
+    "technical": "Technique",
+    "commercial": "Commerciale",
+    "cancellation": "Résiliation"
+  },
+  "qoe": {
+    "eyebrow": "T3 · Score explicable de 0 à 100",
+    "title": "QoE et segmentation",
+    "subtitle": "0 = très mauvaise expérience, 100 = excellente. Une formule pondérée publique, sans modèle d’apprentissage.",
+    "coverage": "{{evaluated}} évalués · {{missing}} non évalués",
+    "segments": "Segments d’expérience",
+    "segment": "Segment",
+    "product": {
+      "title": "QoE par produit",
+      "subtitle": "Score moyen"
+    },
+    "vsChurn": {
+      "title": "QoE et risque de churn",
+      "subtitle": "Part de chaque classe d’expérience dans le groupe à risque élevé"
+    },
+    "governorate": {
+      "title": "QoE par gouvernorat",
+      "subtitle": "Les dix moyennes les plus basses. Cliquez une barre pour ouvrir la carte."
+    },
+    "factors": {
+      "title": "De quoi le score est fait",
+      "subtitle": "Note moyenne par composante, tous les clients et ceux sous 65"
+    },
+    "impacted": "Clients sous 65",
+    "lost": {
+      "title": "Ce qui coûte le plus de points",
+      "subtitle": "Points perdus en moyenne par client"
+    },
+    "pointsLost": "Points perdus",
+    "formula": {
+      "title": "La formule",
+      "subtitle": "Tous les poids et seuils, en clair",
+      "note": "Chaque composante est une note de 0 à 100. Une composante absente pour un client est écartée et les autres poids sont répartis à nouveau. Les poids ont été choisis en comparant les clients partis en octobre à des clients semblables restés."
+    }
+  },
+  "explain": {
+    "title": "Explicabilité",
+    "subtitle": "Le score d’un client",
+    "examples": "Exemples : {{band}}",
+    "parameter": "Paramètre",
+    "normalised": "Normalisé",
+    "weight": "Poids",
+    "contribution": "Points",
+    "notEvaluated": "Aucune donnée d’expérience pour ce client : pas de score attribué.",
+    "noBreakdown": "Aucune composante à afficher pour ce client."
+  },
+  "customers": {
+    "eyebrow": "Client 360",
+    "title": "Clients",
+    "subtitle": "Trouvez un jeton client et ouvrez sa fiche complète.",
+    "capped": "Les 500 risques les plus élevés sont listés. Cherchez un jeton pour trouver les autres."
+  },
+  "customer": {
+    "profile": "Fiche client",
+    "back": "Tous les clients",
+    "notFound": "Client introuvable",
+    "notFoundHint": "Aucun client ne porte le jeton {{token}}.",
+    "months": "{{count}} mois",
+    "tenureMonths": "{{count}} mois d’ancienneté",
+    "value": "Valeur : {{value}}",
+    "homeSite": "Site d’attache",
+    "location": "Localisation",
+    "showOnMap": "Voir sur la carte",
+    "churnScore": "Risque de churn",
+    "qoeScore": "Score QoE",
+    "networkExperience": "Expérience réseau",
+    "siteHealth": "Santé du site d’attache",
+    "openIncidentsAtSite": "{{count}} incidents en cours sur ce site",
+    "openIncidentsAtSite_one": "{{count}} incident en cours sur ce site",
+    "sections": "Sections du client",
+    "tab": {
+      "overview": "Synthèse",
+      "churn": "Churn",
+      "experience": "Expérience",
+      "contacts": "Contacts",
+      "network": "Réseau",
+      "insights": "Analyse"
+    },
+    "historyTimeline": "Historique",
+    "historyHint": "Sélectionnez un mois pour voir ce qui s’est passé.",
+    "riskFactors": "Facteurs de risque",
+    "riskIndicators": "Indicateurs contributifs",
+    "recommended": "Action recommandée",
+    "priorityScore": "Score de priorité {{value}} (rang de risque × valeur × écart d’expérience)",
+    "activity": "Activité historique",
+    "activityHint": "Consommation data mensuelle, mois de churn en rouge",
+    "dataUsage": "Consommation data",
+    "churnEvents": "Événements de churn",
+    "churnSummary": "Rang de risque pour octobre : {{value}}. Mois de départ passés : {{count}}.",
+    "vsNational": "Comparaison à la moyenne",
+    "vsNationalHint": "Score normalisé par paramètre",
+    "thisCustomer": "Ce client",
+    "nationalAverage": "Tous les clients",
+    "contactHistory": "Historique des contacts",
+    "contactCount": "{{count}} contacts",
+    "contactCount_one": "{{count}} contact",
+    "noContacts": "Aucun contact enregistré",
+    "homeSiteKpis": "KPI radio du site d’attache",
+    "siteIncidents": "Incidents du site d’attache",
+    "last90": "90 derniers jours",
+    "insightsTitle": "En clair",
+    "insightsSubtitle": "Phrases composées à partir de cette fiche",
+    "open360": "Ouvrir Client 360"
+  },
+  "history": {
+    "active": "Actif",
+    "inactive": "Ligne inactive",
+    "suspended": "Box suspendue",
+    "legend_inactive": "Vert : ligne active. Rouge : ligne inactive.",
+    "legend_suspended": "Vert : box active. Rouge : box suspendue.",
+    "usageLegend": "Consommation data",
+    "contact": "Contact",
+    "siteIncident": "Incident du site",
+    "noBss": "Pas de données de facturation après septembre",
+    "usage": "{{value}} Go consommés",
+    "quiet": "Aucun contact ni incident ce mois-ci.",
+    "contacts": "{{count}} contacts",
+    "contacts_one": "{{count}} contact",
+    "incidents": "{{count}} incidents",
+    "incidents_one": "{{count}} incident"
+  },
+  "indicator": {
+    "notEvaluated": "Expérience non évaluée (aucune donnée)",
+    "qoe": "Score QoE de {{score}} sur 100",
+    "pastChurn": "{{count}} mois de churn passés",
+    "contacts": "{{count}} contacts sur les 12 derniers mois",
+    "contacts_one": "{{count}} contact sur les 12 derniers mois",
+    "tenure": "{{count}} mois d’ancienneté",
+    "weakest": "Paramètre le plus faible : {{factor}}",
+    "disclaimer": "Indicateurs tirés des données, pas une explication du modèle de départ."
+  },
+  "insight360": {
+    "experience": "L’expérience est notée {{score}} sur 100 ({{band}}). La plus forte perte vient de « {{factor}} », qui coûte {{points}} points.",
+    "notEvaluated": "Aucune donnée d’expérience pour ce client : aucun score n’est avancé.",
+    "siteHealthy": "Le site d’attache {{site}} a une santé de {{health}}, sans cause réseau dominante.",
+    "siteDegraded": "Le site d’attache {{site}} a une santé de {{health}}. {{cause}}.",
+    "churn": "Rang de risque de départ pour octobre : {{value}} (risque {{risk}}). Mois de départ passés : {{count}}.",
+    "action": "Prochaine étape proposée : {{action}}.",
+    "contact": "Si ce client contacte le service, le motif le plus probable est {{code}} : {{label}}."
+  },
+  "actions": {
+    "eyebrow": "Décider et agir",
+    "title": "Centre d’actions",
+    "subtitle": "Qui appeler, quels sites corriger et quels segments cibler, avec les chiffres qui justifient chaque choix.",
+    "filterStatus": "Filtrer par statut",
+    "all": "Tous",
+    "open": "Actions ouvertes",
+    "ofTotal": "sur {{total}} recommandations",
+    "section": {
+      "customer": "Clients à contacter",
+      "site": "Sites à inspecter",
+      "segment": "Segments à cibler"
+    },
+    "rule": {
+      "customer": "Priorité = rang de risque × valeur client × (1 + écart d’expérience sous 65).",
+      "site": "Priorité = clients impactés × gravité (100 − santé) × (1 + récurrence sur 4 semaines).",
+      "segment": "Priorité = clients à risque élevé × (1 + 2 × part des clients sous 65)."
+    },
+    "formula": {
+      "customer": "Score {{score}} ≈ {{probability}} (rang de risque) × {{value}} (valeur) × {{gap}} (écart d’expérience)",
+      "site": "Score {{score}} ≈ {{impacted}} (impactés) × {{gravity}} (gravité) × {{recurrence}} (récurrence)",
+      "segment": "Score {{score}} ≈ {{expected}} (risque élevé) × {{weight}} (poids d’expérience)"
+    },
+    "level": {
+      "p1": "Priorité 1",
+      "p2": "Priorité 2",
+      "p3": "Priorité 3"
+    },
+    "statusFor": "Statut de {{token}}",
+    "updated": "{{token}} passé à « {{status}} »",
+    "undo": "Annuler",
+    "disclaimer": "Les statuts sont enregistrés sur le serveur. La règle de priorité figure sur chaque carte."
+  },
+  "reason": {
+    "isolatedQoe": "Expérience faible (QoE {{qoe}}), bien que le site de rattachement ait une santé de 65 ou plus.",
+    "lowQoe": "Expérience faible (QoE {{qoe}}), et le site de rattachement est sous une santé de 65.",
+    "pastChurn": "A déjà churné : {{months}} mois passés.",
+    "repeatContact": "Contacts répétés : {{contacts}} sur les 12 derniers mois.",
+    "newCustomer": "Client récent : ancienneté de {{tenure}} mois.",
+    "riskScore": "Score de churn au-dessus du niveau faible, sans autre déclencheur net.",
+    "stable": "Aucun signal d’alerte : score de churn faible, ni contacts répétés ni alerte d’expérience.",
+    "cause_congestion": "La congestion touche {{customers}} clients sous 65.",
+    "cause_availability": "Les défauts de disponibilité touchent {{customers}} clients sous 65.",
+    "cause_coverage": "La couverture faible touche {{customers}} clients sous 65.",
+    "cause_interference": "L’interférence touche {{customers}} clients sous 65.",
+    "cause_none": "{{customers}} clients sous 65 sur ce site.",
+    "experience": "{{share}} % des {{customers}} clients de ce segment sont sous 65.",
+    "churn": "Beaucoup de clients à risque élevé dans un segment de {{customers}}."
+  },
+  "insight": {
+    "eyebrow": "Assistant",
+    "title": "Assistant IA",
+    "subtitle": "Les questions les plus fréquentes du service client, du réseau et du marketing.",
+    "history": "Conversations",
+    "new": "Nouvelle conversation",
+    "untitled": "Conversation vide",
+    "welcome": "Que voulez-vous savoir ?",
+    "welcomeHint": "Choisissez une question proposée, ou écrivez la vôtre.",
+    "suggested": "Questions proposées",
+    "placeholder": "Churn, sites, QoE, clients ou produits…",
+    "send": "Envoyer",
+    "sources": "Sources",
+    "noSources": "Les sources de la dernière réponse s’affichent ici.",
+    "rows": "{{formatted}} lignes",
+    "explore": "Explorer dans VORTEX",
+    "fallback": "Seuls ces sujets ont une réponse : départs par gouvernorat, sites à réparer, clients prioritaires, mobile contre Maxbox.",
+    "question": {
+      "churnGovernorates": "Quels gouvernorats ont le risque de churn le plus élevé ?",
+      "sitesAttention": "Quels sites réseau faut-il traiter ?",
+      "qoeDrivers": "Quels facteurs dégradent le plus la QoE ?",
+      "priorityCustomers": "Quels clients faut-il traiter en priorité ?",
+      "mobileVsMaxbox": "Comparer les performances mobile et Maxbox."
+    },
+    "answer": {
+      "churnGovernorates": "{{gov}} a le rang de risque moyen le plus élevé, {{value}} sur 100, {{ratio}} fois la moyenne nationale.",
+      "sitesAttention": "{{count}} sites ont une santé inférieure à 65. Commencez par {{token}} à {{gov}}, qui a la plus forte priorité curative.",
+      "qoeDrivers": "Le facteur « {{factor}} » coûte le plus : {{points}} points en moyenne par client évalué.",
+      "priorityCustomers": "Appelez d’abord {{token}}. {{count}} clients sont dans le groupe à risque élevé ; voici les cinq premiers.",
+      "mobileVsMaxbox": "La QoE moyenne est de {{mobile}} pour le mobile et {{maxbox}} pour Maxbox. La liste donne la part de clients sous 65."
+    },
+    "tableNote": {
+      "churnGovernorates": "Rang de risque moyen",
+      "sitesAttention": "Score de priorité curative",
+      "qoeDrivers": "Points perdus en moyenne",
+      "priorityCustomers": "Rang de risque",
+      "mobileVsMaxbox": "Part de clients sous 65"
+    },
+    "dataset": {
+      "churnScores": "Scores de départ T1",
+      "qoeScores": "Scores d’expérience T3",
+      "siteKpis": "Indicateurs radio des sites",
+      "incidents": "Incidents réseau"
+    },
+    "mode": "Aucun service d’IA n’est connecté. Chaque question proposée lance un calcul fixe sur les données.",
+    "tag": "données du hackathon"
+  },
+  "notification": {
+    "label": "Notifications, {{count}} non lues",
+    "title": "Notifications",
+    "markAll": "Tout marquer comme lu",
+    "unread": "Non lue",
+    "incident": "Incident {{severity}} en cours sur {{site}}, {{gov}}",
+    "churn": "Scores d’octobre chargés : {{count}} clients dans le groupe à risque élevé"
+  },
+  "settings": {
+    "eyebrow": "Préférences",
+    "title": "Paramètres",
+    "subtitle": "L’apparence reste dans ce navigateur. Les statuts des actions sont enregistrés sur le serveur.",
+    "appearance": "Apparence",
+    "application": "Application",
+    "data": "Données et confidentialité",
+    "theme": "Thème",
+    "themeHint": "Graphiques, carte, fenêtres et scène 3D le suivent.",
+    "languageHint": "L’arabe bascule toute l’interface de droite à gauche.",
+    "motion": "Réduire les animations",
+    "motionHint": "Arrête l’animation 3D et les transitions de la carte.",
+    "reset": "Réinitialiser le suivi",
+    "resetHint": "Statuts des actions, notifications lues et conversations.",
+    "resetAction": "Réinitialiser",
+    "resetConfirm": "Efface les statuts des actions, les notifications lues et les conversations de l’assistant.",
+    "resetDone": "Suivi réinitialisé",
+    "data1": "Les chiffres viennent des données de l’équipe sur le serveur. Le navigateur ne reçoit que ce qu’un écran affiche et n’en conserve rien.",
+    "data2": "Rien n’est envoyé à un service externe, et les clients, sites et cellules n’apparaissent que sous leurs jetons.",
+    "data3": "Seule l’application est mise en cache, jamais les données.",
+    "attribution": "Limites : geoBoundaries (gbOpen), © contributeurs OpenStreetMap, ODbL. VORTEX est un projet de hackathon, pas un produit officiel d’Orange.",
+    "tagline": "See the Signal. Predict the Impact. Take Action."
+  },
+  "units": {
+    "gb": "{{value}} Go"
+  },
+  "landing": {
+    "kicker": "Expérience et fidélité client · Tunisie",
+    "titleLead": "Chaque appel coupé a une",
+    "titleAccent": "adresse.",
+    "lede": "VORTEX réunit la qualité du réseau, les contacts clients et le risque de départ sur une seule carte de la Tunisie, pour corriger ce qui fait partir les clients.",
+    "pick": "choisissez un gouvernorat",
+    "mapLabel": "Maquette 3D de la Tunisie et de ses 24 gouvernorats",
+    "mapKey": "Hauteur : nombre de délégations. Faites glisser pour tourner.",
+    "delegations": "{{count}} délégations",
+    "sources": "Sources cartographiques",
+    "tagline": "See the Signal. Predict the Impact. Take Action.",
+    "project": "Projet",
+    "dataText": "Données pseudonymisées du hackathon, lisibles après connexion. Aucun client n’est identifié.",
+    "projectText": "Orange AI Hackathon 2026. Ce n’est pas un produit officiel d’Orange.",
+    "steps": {
+      "find": {
+        "title": "Situer sur la carte",
+        "text": "24 gouvernorats, jusqu’au site"
+      },
+      "see": {
+        "title": "Voir qui est touché",
+        "text": "Qualité, contacts et risque de départ par client"
+      },
+      "act": {
+        "title": "Agir pour les garder",
+        "text": "Actions classées par une règle visible"
+      }
+    },
+    "ctaTitle": "Commencez là où ça fait mal.",
+    "ctaText": "Connectez-vous et suivez un site faible jusqu’aux clients concernés.",
+    "about": "Expérience et fidélité client d’un réseau mobile : qualité, contacts et risque de départ au même endroit.",
+    "backToTop": "Haut de page"
+  },
+  "auth": {
+    "title": "Accéder à la plateforme",
+    "email": "Nom d’utilisateur",
+    "password": "Mot de passe",
+    "show": "Afficher le mot de passe",
+    "hide": "Masquer le mot de passe",
+    "submit": "Se connecter",
+    "submitting": "Connexion…",
+    "notice": "Le mot de passe est vérifié par votre serveur, qui n’en garde qu’une empreinte. L’accès dure huit heures.",
+    "errorEmail": "Saisissez votre nom d’utilisateur.",
+    "errorPassword": "Saisissez au moins 4 caractères.",
+    "required": "Connectez-vous pour ouvrir cette page.",
+    "requiredPlace": "Connectez-vous pour ouvrir {{place}} sur la carte.",
+    "signedIn": "Vous êtes connecté",
+    "continue": "Ouvrir la plateforme",
+    "back": "Retour à l’accueil",
+    "drawing": "Tunisie · {{count}} gouvernorats",
+    "refused": {
+      "wrong": "Nom d’utilisateur ou mot de passe incorrect.",
+      "locked": "Trop de tentatives. Attendez dix minutes.",
+      "down": "Le serveur n’a pas répondu. Vérifiez la connexion SSH."
+    }
+  },
+  "pwa": {
+    "installAction": "Installer",
+    "install": "Installer VORTEX",
+    "installHint": "Ajoutez l’application à cet appareil.",
+    "installUnavailable": "Le navigateur propose l’installation dans son menu quand elle est possible, sur la version de production.",
+    "installed": "VORTEX est installé",
+    "offline": "Hors ligne : le serveur est injoignable.",
+    "offlineReady": "Prêt à fonctionner hors ligne",
+    "updateTitle": "Nouvelle version disponible",
+    "updateHint": "Rechargez pour appliquer la mise à jour.",
+    "reload": "Recharger"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "hint": "Cette adresse ne correspond à aucune vue VORTEX."
+  },
+  "briefing": {
+    "kicker": "Point du matin",
+    "headline": "C’est à <gov>{{gov}}</gov> que le réseau fait mal aujourd’hui.",
+    "body": "<sites>{{sites}} sites</sites> y sont sous une santé de 65, laissant <customers>{{customers}} clients</customers> avec une mauvaise expérience, {{cause}}. Dans tout le pays, <risk>{{risk}} clients</risk> ont un score de churn élevé sur la cible d’octobre 2026.",
+    "cause": {
+      "congestion": "surtout à cause de la congestion",
+      "availability": "surtout à cause de pannes de sites",
+      "coverage": "surtout à cause d’une couverture faible",
+      "interference": "surtout à cause d’interférences radio",
+      "none": "sans cause unique dominante"
+    },
+    "open": "Ouvrir {{gov}} sur la carte",
+    "note": "commencez ici",
+    "headlineExperience": "<gov>{{gov}}</gov> est là où les clients souffrent le plus.",
+    "bodyExperience": "<customers>{{customers}} clients</customers> y ont un score d’expérience sous 65, alors qu’<sites>aucun site</sites> n’est sous une santé de 65 : les indicateurs radio seuls ne l’expliquent pas. Dans tout le pays, <risk>{{risk}} clients</risk> ont un score de churn élevé sur la cible d’octobre 2026."
+  },
+  "loyalty": {
+    "title": "Du signal à la fidélité",
+    "subtitle": "Comment la qualité du réseau se relie aux clients que vous risquez de perdre, sur la même base.",
+    "step": {
+      "network": "Réseau",
+      "experience": "Expérience",
+      "contacts": "Contacts",
+      "loyalty": "Fidélité"
+    },
+    "meaning": {
+      "network": "sites sous une santé de 65",
+      "experience": "clients sous une QoE de 65 ({{share}} des évalués)",
+      "contacts": "d’entre eux ont contacté le service ({{share}})",
+      "loyalty": "d’entre eux à risque de départ élevé ou moyen"
+    },
+    "ratio": "Les clients mal servis sont {{ratio}} fois plus souvent dans le groupe à risque élevé : {{impacted}} contre {{others}}.",
+    "caveat": "Une association, pas une preuve de cause."
+  },
+  "live": {
+    "placeholders": "ESSAI : les résultats {{list}} ne sont pas chargés ; ces chiffres sont des valeurs de remplacement."
+  },
+  "t3": {
+    "component": {
+      "voix": "Appels voix",
+      "navigation": "Navigation web",
+      "streaming": "Vidéo en streaming",
+      "messagerie": "Messagerie instantanée",
+      "site": "Qualité du site d’attache",
+      "contacts": "Contacts avec Orange",
+      "bss_active": "Ligne active",
+      "bss_trend": "Tendance d’usage",
+      "presence": "Service dès le début",
+      "regularity": "Usage régulier",
+      "november": "Usage en novembre",
+      "continuity": "Continuité"
+    },
+    "formula": "Score = (1 − {{lambda}}) × moyenne pondérée ({{average}}) + {{lambda}} × composante la plus faible ({{weakest}})."
+  },
+  "source": {
+    "badge": "Données du hackathon",
+    "tooltip": "Données pseudonymisées de la compétition. Elles restent sur le serveur ; ne les copiez pas.",
+    "footnote": "Données pseudonymisées de l’Orange AI Hackathon. Confidentielles : elles ne quittent pas l’espace de travail."
+  },
+  "next": {
+    "title": "Motif probable du prochain contact",
+    "own": "{{matches}} de ses {{total}} contacts enregistrés",
+    "group": "{{matches}} contacts sur {{total}} de clients semblables (même produit, même état du site)",
+    "test": "Règle testée sur le dernier contact de {{tested}} clients, masqué : juste dans {{hit}} des cas, contre {{baseline}} en citant toujours le code le plus fréquent.",
+    "none": "Aucun contact enregistré pour s’appuyer."
+  }
+}

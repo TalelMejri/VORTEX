@@ -1,0 +1,173 @@
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/archivo/wdth.css';
+@import '@fontsource/caveat/latin-600.css';
+@import '@fontsource/caveat/latin-ext-600.css';
+@import '@fontsource/aref-ruqaa/arabic-700.css';
+@import '@fontsource/ibm-plex-mono/latin-400.css';
+@import '@fontsource/ibm-plex-mono/latin-500.css';
+@import '@fontsource/ibm-plex-sans-arabic/arabic-400.css';
+@import '@fontsource/ibm-plex-sans-arabic/latin-400.css';
+@import '@fontsource/ibm-plex-sans-arabic/arabic-500.css';
+@import '@fontsource/ibm-plex-sans-arabic/latin-500.css';
+@import '@fontsource/ibm-plex-sans-arabic/arabic-600.css';
+@import '@fontsource/ibm-plex-sans-arabic/latin-600.css';
+@import '@fontsource/ibm-plex-sans-arabic/arabic-700.css';
+@import '@fontsource/ibm-plex-sans-arabic/latin-700.css';
+@import 'tailwindcss';
+@import './tokens.css';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-brand: var(--brand);
+  --color-brand-ink: var(--brand-ink);
+  --color-brand-soft: var(--brand-soft);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-critical: var(--critical);
+  --color-success-ink: var(--success-ink);
+  --color-critical-ink: var(--critical-ink);
+  --color-rail: var(--rail);
+  --color-rail-2: var(--rail-2);
+  --color-rail-ink: var(--rail-ink);
+  --color-rail-ink-2: var(--rail-ink-2);
+  --color-rail-line: var(--rail-line);
+  --font-sans: 'Inter Variable', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --font-display: 'Archivo Variable', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --font-hand: 'Caveat', 'Aref Ruqaa', cursive;
+  --font-mono: 'IBM Plex Mono', 'IBM Plex Sans Arabic', ui-monospace, monospace;
+  /* Square corners, as in the Orange design system. */
+  /* Type scale: 2xs 11px, xs 12px, body 13px, sm 14px, lead 15px, then headings. */
+  --text-2xs: 0.6875rem;
+  --text-2xs--line-height: 1.45;
+  --text-body: 0.8125rem;
+  --text-body--line-height: 1.55;
+  --text-lead: 0.9375rem;
+  --text-lead--line-height: 1.65;
+  --color-landing: var(--landing-bg);
+  --color-landing-footer: var(--landing-footer);
+  --color-field-line: var(--field-line);
+  --radius-sm: 1px;
+  --radius-md: 2px;
+  --radius-lg: 2px;
+  --shadow-pop: var(--shadow-pop);
+}
+
+@layer base {
+  *, *::before, *::after { border-color: var(--line); }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.015em; }
+  :lang(ar) body, html:lang(ar) body { font-family: 'IBM Plex Sans Arabic', 'Inter Variable', sans-serif; line-height: 1.65; }
+  html:lang(ar) * { letter-spacing: 0 !important; }
+  /* Arabic labels use the Arabic text face; the mono space glyph is too wide for them. */
+  html:lang(ar) :is(label.font-mono, p.font-mono, .eyebrow) { font-family: 'IBM Plex Sans Arabic', sans-serif; }
+  :focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+  ::selection { background: color-mix(in srgb, var(--brand) 35%, transparent); }
+  button, [role='button'] { cursor: pointer; }
+  /* Grid items may not force their column wider than the page. */
+  :where(.grid) > :where(*) { min-width: 0; }
+  /* Scroll areas contain their absolutely positioned screen-reader text. */
+  :where(.overflow-x-auto, .overflow-auto, .overflow-y-auto) { position: relative; }
+  button:disabled { cursor: not-allowed; }
+  * { scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
+}
+
+html.theme-transition *, html.theme-transition *::before, html.theme-transition *::after {
+  transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, fill 0.25s ease !important;
+}
+
+html.reduce-motion *, html.reduce-motion *::before, html.reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@utility panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+
+@utility eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--ink-3);
+}
+
+@utility tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+/* A faint survey grid and a warm glow where the 3D model stands. */
+@utility survey-field {
+  background-image:
+    radial-gradient(closest-side, color-mix(in srgb, var(--brand) 13%, transparent), transparent),
+    linear-gradient(color-mix(in srgb, var(--model-grid) 26%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--model-grid) 26%, transparent) 1px, transparent 1px);
+  background-size: 100% 100%, 48px 48px, 48px 48px;
+  background-repeat: no-repeat, repeat, repeat;
+}
+
+/* Pen marks reveal themselves once, like a stroke being drawn. */
+.sketch { clip-path: inset(0 100% 0 0); animation: sketch-in 0.7s 0.7s cubic-bezier(0.4, 0, 0.2, 1) forwards; }
+[dir='rtl'] .sketch { clip-path: inset(0 0 0 100%); }
+@keyframes sketch-in { to { clip-path: inset(-30% -10% -30% -10%); } }
+
+/* Map chrome */
+.maplibregl-map { font-family: inherit; background: var(--map-sea); }
+.maplibregl-ctrl-group { background: var(--surface) !important; border: 1px solid var(--line); box-shadow: none !important; }
+.maplibregl-ctrl-group button + button { border-top: 1px solid var(--line) !important; }
+.dark .maplibregl-ctrl-group button span { filter: invert(0.9); }
+.maplibregl-ctrl-attrib { background: color-mix(in srgb, var(--surface) 80%, transparent) !important; color: var(--ink-3); font-size: 10px; }
+.maplibregl-ctrl-attrib a { color: var(--ink-2) !important; }
+.maplibregl-ctrl-scale { background: color-mix(in srgb, var(--surface) 80%, transparent) !important; color: var(--ink-2) !important; border-color: var(--line-strong) !important; }
+.maplibregl-popup-content { background: var(--surface) !important; color: var(--ink); border: 1px solid var(--line-strong); border-radius: var(--radius-md) !important; box-shadow: var(--shadow-pop) !important; padding: 8px 10px !important; font-size: 12px; }
+.maplibregl-popup-tip { display: none; }
+
+/* On a phone the scale bar would run into the data credit, which has to stay. */
+@media (max-width: 639px) { .maplibregl-ctrl-scale { display: none !important; } }
+
+.map-label { pointer-events: none; font-size: 11px; font-weight: 600; color: var(--ink); text-shadow: 0 0 3px var(--map-land), 0 0 3px var(--map-land), 0 0 6px var(--map-land); white-space: nowrap; }
+.map-label-sm { font-size: 10px; font-weight: 500; color: var(--ink-2); }
+
+/* A 24px target around a smaller diamond. */
+.incident-marker { width: 24px; height: 24px; cursor: pointer; border: 0; background: transparent; padding: 0; }
+.incident-marker::before { content: ''; position: absolute; inset: 7px; transform: rotate(45deg); background: var(--marker); border: 1.5px solid #fff; }
+.incident-marker::after { content: ''; position: absolute; inset: 0; border: 1.5px solid var(--marker); border-radius: 50%; animation: ping-ring 1.8s ease-out infinite; }
+.incident-marker[data-status='resolved']::after { display: none; }
+.incident-marker[data-status='resolved']::before { opacity: 0.55; }
+
+/* The map positions markers with `transform`, so only the inner ring is animated. */
+.site-halo { width: 26px; height: 26px; pointer-events: none; }
+.site-halo::after { content: ''; position: absolute; inset: 0; border: 2px solid color-mix(in srgb, var(--band-critical) 45%, #ffffff); border-radius: 50%; animation: ping-ring 2s ease-out infinite; }
+
+@keyframes ping-ring {
+  from { transform: scale(0.5); opacity: 0.9; }
+  to { transform: scale(1.6); opacity: 0; }
+}
